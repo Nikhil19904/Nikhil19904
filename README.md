@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Nikhil!
 
-### 📊 Aspiring Data Analyst | SQL | Python | Power BI | Excel
+
 
 I am an aspiring Data Analyst passionate about transforming raw data into meaningful insights and solving real-world business problems through data.
 
