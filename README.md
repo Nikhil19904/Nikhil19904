@@ -6,6 +6,10 @@ I am an aspiring Data Analyst passionate about transforming raw data into meanin
 
 I enjoy exploring datasets, identifying trends, building interactive dashboards, and presenting insights that support data-driven decision-making.
 
+<p align="center">
+  <img src="project-banner.png" width="100%" alt="Flipkart Product Analytics Banner">
+</p>
+
 ---
 
 ## 🙋‍♂️ About Me
