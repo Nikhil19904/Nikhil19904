@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480" role="img" aria-labelledby="title desc">
+  <title id="title">Nikhil — Aspiring Data Analyst</title>
+  <desc id="desc">Animated data analytics banner with SQL, Python, Power BI, Excel, and a dashboard visualization.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07182f"/><stop offset=".55" stop-color="#102e52"/><stop offset="1" stop-color="#07566b"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#37d6c0"/><stop offset="1" stop-color="#64a5ff"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1600" height="480" rx="28" fill="url(#bg)"/>
+  <circle cx="1450" cy="30" r="240" fill="#38c9c0" opacity=".08"/>
+  <circle cx="1200" cy="470" r="300" fill="#6c9cff" opacity=".08"/>
+  <g opacity=".14" stroke="#9ed9ef">
+    <path d="M0 90H1600M0 180H1600M0 270H1600M0 360H1600"/>
+    <path d="M200 0V480M400 0V480M600 0V480M800 0V480M1000 0V480M1200 0V480M1400 0V480"/>
+  </g>
+  <g transform="translate(94 88)" font-family="Inter,Segoe UI,Arial,sans-serif">
+    <rect x="0" y="0" width="74" height="6" rx="3" fill="url(#line)"/>
+    <text x="0" y="76" font-size="62" font-weight="800" fill="#ffffff">HI, I'M NIKHIL</text>
+    <text x="0" y="137" font-size="39" font-weight="700" fill="#c8e7f5">ASPIRING DATA ANALYST</text>
+    <text x="2" y="184" font-size="22" fill="#b5cbe0">Turning raw data into meaningful business insights</text>
+    <g transform="translate(0 228)" font-size="18" font-weight="700">
+      <rect width="118" height="42" rx="21" fill="#ffffff" fill-opacity=".12" stroke="#6bd6dc" stroke-opacity=".7"/><text x="59" y="27" fill="#eaffff" text-anchor="middle">SQL</text>
+      <rect x="132" width="142" height="42" rx="21" fill="#ffffff" fill-opacity=".12" stroke="#6bd6dc" stroke-opacity=".7"/><text x="203" y="27" fill="#eaffff" text-anchor="middle">PYTHON</text>
+      <rect x="288" width="150" height="42" rx="21" fill="#ffffff" fill-opacity=".12" stroke="#6bd6dc" stroke-opacity=".7"/><text x="363" y="27" fill="#eaffff" text-anchor="middle">POWER BI</text>
+      <rect x="452" width="132" height="42" rx="21" fill="#ffffff" fill-opacity=".12" stroke="#6bd6dc" stroke-opacity=".7"/><text x="518" y="27" fill="#eaffff" text-anchor="middle">EXCEL</text>
+    </g>
+    <text x="2" y="344" font-size="17" fill="#8fb4d2">DATA ANALYSIS  •  VISUALIZATION  •  BUSINESS THINKING</text>
+  </g>
+  <g transform="translate(830 66)">
+    <rect x="0" y="0" width="660" height="340" rx="22" fill="#f7fbff" opacity=".98"/>
+    <rect x="0" y="0" width="660" height="52" rx="22" fill="#e8f0f8"/>
+    <path d="M0 30Q0 52 22 52H638Q660 52 660 30" fill="#e8f0f8"/>
+    <circle cx="28" cy="26" r="7" fill="#f07178"/><circle cx="52" cy="26" r="7" fill="#f4c45b"/><circle cx="76" cy="26" r="7" fill="#55c88c"/>
+    <text x="110" y="32" fill="#314b68" font-family="Arial,sans-serif" font-size="16" font-weight="700">DATA INSIGHTS DASHBOARD</text>
+    <g transform="translate(26 78)" font-family="Arial,sans-serif">
+      <g><rect width="140" height="68" rx="11" fill="#eaf3ff"/><text x="15" y="25" font-size="12" fill="#657b96">DATA</text><text x="15" y="52" font-size="23" font-weight="700" fill="#193c67">ANALYSIS</text></g>
+      <g transform="translate(153)"><rect width="140" height="68" rx="11" fill="#e8f8f4"/><text x="15" y="25" font-size="12" fill="#657b96">TOOLS</text><text x="15" y="52" font-size="23" font-weight="700" fill="#14796d">SQL + PY</text></g>
+      <g transform="translate(306)"><rect width="140" height="68" rx="11" fill="#fff3e7"/><text x="15" y="25" font-size="12" fill="#8a785e">REPORTING</text><text x="15" y="52" font-size="23" font-weight="700" fill="#b36a20">POWER BI</text></g>
+      <g transform="translate(459)"><rect width="140" height="68" rx="11" fill="#f1edff"/><text x="15" y="25" font-size="12" fill="#756a9a">OUTPUT</text><text x="15" y="52" font-size="23" font-weight="700" fill="#6852a9">INSIGHTS</text></g>
+    </g>
+    <g transform="translate(28 172)">
+      <rect width="370" height="142" rx="12" fill="#ffffff" stroke="#e0e9f2"/>
+      <text x="18" y="25" fill="#344b68" font-family="Arial,sans-serif" font-size="13" font-weight="700">Trend exploration</text>
+      <path d="M22 112H346M22 78H346M22 44H346" stroke="#e8eef5"/>
+      <path d="M30 105 C78 100 90 63 136 76 S205 91 244 48 S306 65 342 30" fill="none" stroke="url(#line)" stroke-width="5" stroke-linecap="round" filter="url(#glow)" stroke-dasharray="520" stroke-dashoffset="520">
+        <animate attributeName="stroke-dashoffset" from="520" to="0" dur="3.5s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="342" cy="30" r="6" fill="#38c7c0"><animate attributeName="r" values="5;9;5" dur="1.8s" repeatCount="indefinite"/></circle>
+    </g>
+    <g transform="translate(416 172)">
+      <rect width="216" height="142" rx="12" fill="#ffffff" stroke="#e0e9f2"/>
+      <text x="16" y="25" fill="#344b68" font-family="Arial,sans-serif" font-size="13" font-weight="700">Analysis workflow</text>
+      <g transform="translate(20 48)">
+        <rect x="0" y="0" width="36" height="65" rx="6" fill="#e6f5f5"/>
+        <rect x="48" y="0" width="36" height="65" rx="6" fill="#e9efff"/>
+        <rect x="96" y="0" width="36" height="65" rx="6" fill="#fff1e4"/>
+        <rect x="144" y="0" width="32" height="65" rx="6" fill="#eee9ff"/>
+        <g fill="#2b536e"><text x="18" y="39" text-anchor="middle" font-size="10">SQL</text><text x="66" y="39" text-anchor="middle" font-size="10">PY</text><text x="114" y="39" text-anchor="middle" font-size="10">BI</text><text x="160" y="39" text-anchor="middle" font-size="9">KPI</text></g>
+        <path d="M37 32H46M85 32H94M133 32H142" stroke="#62a4b8" stroke-width="2" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+  <text x="96" y="444" fill="#91b6d1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16">EXPLORE MY DATA ANALYTICS PROJECTS</text>
+  <text x="1502" y="444" fill="#91b6d1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" text-anchor="end">GITHUB PORTFOLIO</text>
+</svg>
