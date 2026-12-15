@@ -7,7 +7,13 @@ I am an aspiring Data Analyst passionate about transforming raw data into meanin
 I enjoy exploring datasets, identifying trends, building interactive dashboards, and presenting insights that support data-driven decision-making.
 
 <p align="center">
-  <img src="project-banner.png" width="100%" alt="Flipkart Product Analytics Banner">
+  <a href="https://github.com/Nikhil19904/Flipkart-Product-Analytics">
+    <img src="./profile-banner.svg" width="100%" alt="Nikhil — Aspiring Data Analyst | SQL, Python, Power BI and Excel">
+  </a>
+</p>
+
+<p align="center">
+  <sub>Click the banner to explore my featured analytics project.</sub>
 </p>
 
 ---
