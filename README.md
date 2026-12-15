@@ -74,6 +74,14 @@ An ongoing project focused on analyzing electric vehicle charging infrastructure
 
 ---
 
+## 🧊 3D Contribution Graph
+
+![3D GitHub Contribution Graph](./profile-3d-contrib/profile-night-rainbow.svg)
+
+<sub>This graph is generated automatically by GitHub Actions. The first image may appear after the workflow runs successfully.</sub>
+
+---
+
 ## 📊 GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nikhil19904&show_icons=true&theme=tokyonight&hide_border=true)
