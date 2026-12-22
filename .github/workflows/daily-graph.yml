@@ -1,0 +1,34 @@
+name: Update daily contribution graph
+
+on:
+  schedule:
+    - cron: "47 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/daily_graph.py
+      - .github/workflows/daily-graph.yml
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw graph
+        run: python3 scripts/daily_graph.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Commit graph
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/daily-contributions.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "Update daily contribution graph"
+          git pull --rebase
+          git push

@@ -107,7 +107,7 @@ Studying India's domestic aviation (May–Oct 2026) using DGCA and AAI data: pas
 ### 📅 Daily Contributions
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nikhil19904&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Daily contribution graph">
+  <img src="./assets/daily-contributions.svg" width="100%" alt="Daily contributions over the last 30 days">
 </p>
 
 ### 🌈 A Year in 3D
