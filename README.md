@@ -42,6 +42,27 @@ flowchart LR
     E -.next question.-> A
 ```
 
+## 🛠️ Skills
+
+<p align="center">
+  <img src="./icons/python.svg" width="80" alt="Python">
+  <img src="./icons/pandas.svg" width="80" alt="Pandas">
+  <img src="./icons/numpy.svg" width="80" alt="NumPy">
+  <img src="./icons/mysql.svg" width="80" alt="MySQL">
+  <img src="./icons/powerbi.svg" width="80" alt="Power BI">
+  <img src="./icons/microsoftexcel.svg" width="80" alt="Excel">
+</p>
+<p align="center">
+  <img src="./icons/streamlit.svg" width="80" alt="Streamlit">
+  <img src="./icons/plotly.svg" width="80" alt="Plotly">
+  <img src="./icons/jupyter.svg" width="80" alt="Jupyter">
+  <img src="./icons/git.svg" width="80" alt="Git">
+  <img src="./icons/github.svg" width="80" alt="GitHub">
+  <img src="./icons/visualstudiocode.svg" width="80" alt="VS Code">
+</p>
+
+<p align="center"><b>Also:</b> SQL • Matplotlib • Seaborn • GeoPandas • WPS Spreadsheet</p>
+
 ## 🔍 Questions My Projects Explore
 
 | Question | Project |
@@ -77,34 +98,23 @@ Studying India's domestic aviation (May–Oct 2026) using DGCA and AAI data: pas
 
 `Excel` `MySQL` `Power BI`
 
-## 🛠️ Skills
+## 📈 GitHub Activity
 
 <p align="center">
-  <img src="./icons/python.svg" width="80" alt="Python">
-  <img src="./icons/pandas.svg" width="80" alt="Pandas">
-  <img src="./icons/numpy.svg" width="80" alt="NumPy">
-  <img src="./icons/mysql.svg" width="80" alt="MySQL">
-  <img src="./icons/powerbi.svg" width="80" alt="Power BI">
-  <img src="./icons/microsoftexcel.svg" width="80" alt="Excel">
-</p>
-<p align="center">
-  <img src="./icons/streamlit.svg" width="80" alt="Streamlit">
-  <img src="./icons/plotly.svg" width="80" alt="Plotly">
-  <img src="./icons/jupyter.svg" width="80" alt="Jupyter">
-  <img src="./icons/git.svg" width="80" alt="Git">
-  <img src="./icons/github.svg" width="80" alt="GitHub">
-  <img src="./icons/visualstudiocode.svg" width="80" alt="VS Code">
+  <img src="https://streak-stats.demolab.com?user=Nikhil19904&theme=tokyonight&hide_border=true" alt="Total contributions and daily streak">
 </p>
 
-<p align="center"><b>Also:</b> SQL • Matplotlib • Seaborn • GeoPandas • WPS Spreadsheet</p>
+### 📅 Daily Contributions
 
-<details>
-<summary><b>📈 GitHub activity</b></summary>
-<br>
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="90%" alt="3D GitHub contribution graph">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nikhil19904&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Daily contribution graph">
 </p>
-</details>
+
+### 🌈 A Year in 3D
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution graph">
+</p>
 
 ---
 
