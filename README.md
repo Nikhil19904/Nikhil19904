@@ -52,14 +52,6 @@ flowchart LR
 | How are AC and DC charging points split? | [Delhi EV](https://github.com/Nikhil19904/Delhi_EV_Charging_Analytics) |
 | How do airlines compare on on-time performance? *(in progress)* | [Airline](https://github.com/Nikhil19904/Airline-Operations-On-Time-Performance-Analytics) |
 
-## 💼 Experience
-
-**Data Analyst, Tendr** &nbsp;|&nbsp; *July 2026 – Present* &nbsp;|&nbsp; Remote
-
-- Clean, preprocess and explore data with Python and Pandas
-- Query and transform structured datasets in MySQL
-- Build Power BI dashboards to track KPIs and communicate insights
-
 ## 🚀 Featured Projects
 
 ### 🛍️ [Flipkart Product Analytics](https://github.com/Nikhil19904/Flipkart-Product-Analytics)
@@ -87,13 +79,24 @@ Studying India's domestic aviation (May–Oct 2026) using DGCA and AAI data: pas
 
 ## 🛠️ Skills
 
-| Area | Tools |
-|---|---|
-| **Analysis** | Python, Pandas, NumPy, Excel / WPS |
-| **Database** | SQL, MySQL |
-| **Visualisation** | Power BI, Streamlit, Plotly, Matplotlib, Seaborn |
-| **Geospatial** | GeoPandas |
-| **Tools** | Git, GitHub, Jupyter, VS Code |
+<p align="center">
+  <img src="./icons/python.svg" width="80" alt="Python">
+  <img src="./icons/pandas.svg" width="80" alt="Pandas">
+  <img src="./icons/numpy.svg" width="80" alt="NumPy">
+  <img src="./icons/mysql.svg" width="80" alt="MySQL">
+  <img src="./icons/powerbi.svg" width="80" alt="Power BI">
+  <img src="./icons/microsoftexcel.svg" width="80" alt="Excel">
+</p>
+<p align="center">
+  <img src="./icons/streamlit.svg" width="80" alt="Streamlit">
+  <img src="./icons/plotly.svg" width="80" alt="Plotly">
+  <img src="./icons/jupyter.svg" width="80" alt="Jupyter">
+  <img src="./icons/git.svg" width="80" alt="Git">
+  <img src="./icons/github.svg" width="80" alt="GitHub">
+  <img src="./icons/visualstudiocode.svg" width="80" alt="VS Code">
+</p>
+
+<p align="center"><b>Also:</b> SQL • Matplotlib • Seaborn • GeoPandas • WPS Spreadsheet</p>
 
 <details>
 <summary><b>📈 GitHub activity</b></summary>
