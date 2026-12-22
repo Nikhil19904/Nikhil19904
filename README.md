@@ -80,18 +80,18 @@ Analysed **20,000+ product records** to study categories, brands, pricing, disco
 
 `Python` `Pandas` `MySQL` `Power BI` `Streamlit` &nbsp;•&nbsp; **[Live dashboard →](https://flipkart-nikhil.streamlit.app/)**
 
-<a href="https://github.com/Nikhil19904/Flipkart-Product-Analytics">
+<!-- <a href="https://github.com/Nikhil19904/Flipkart-Product-Analytics">
   <img src="https://raw.githubusercontent.com/Nikhil19904/Flipkart-Product-Analytics/HEAD/screenshots/latest-dashboard-preview.webp" width="80%" alt="Flipkart dashboard preview">
-</a>
+</a> -->
 
 ### ⚡ [Delhi EV Charging Analytics](https://github.com/Nikhil19904/Delhi_EV_Charging_Analytics)
 Mapped Delhi's charging infrastructure across **1,000+ station listings**, comparing districts, operators, AC/DC mix and listed power capacity.
 
 `Python` `GeoPandas` `MySQL` `Power BI` `Streamlit` &nbsp;•&nbsp; **[Live dashboard →](https://delhi-ev-nikhil.streamlit.app/)**
 
-<a href="https://github.com/Nikhil19904/Delhi_EV_Charging_Analytics">
+<!-- <a href="https://github.com/Nikhil19904/Delhi_EV_Charging_Analytics">
   <img src="https://raw.githubusercontent.com/Nikhil19904/Delhi_EV_Charging_Analytics/HEAD/streamlit_app/assets/screenshots/exective-overview.png" width="80%" alt="Delhi EV dashboard preview">
-</a>
+</a> -->
 
 ### ✈️ [Airline Operations & On-Time Performance](https://github.com/Nikhil19904/Airline-Operations-On-Time-Performance-Analytics) &nbsp;`In progress`
 Studying India's domestic aviation (May–Oct 2026) using DGCA and AAI data: passenger traffic, on-time performance, cancellations and load factor.
