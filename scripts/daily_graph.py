@@ -34,17 +34,20 @@ def render(days):
            f'<text x="870" y="36" font-size="14" text-anchor="end" fill="#38bdae">'
            f'Total: {sum(c for _, c in days)}</text>',
            '<line x1="30" y1="255" x2="870" y2="255" stroke="#414868"/>']
-    for i, (date, count) in enumerate(days):
-        x = 33 + i * 28
-        h = max(round(180 * count / top), 3)
-        out.append(f'<rect x="{x}" y="{255 - h}" width="22" height="{h}" rx="4" '
-                   f'fill="{"#38bdae" if count else "#414868"}"/>')
+    points = [(44 + i * 28, 255 - round(180 * count / top)) for i, (_, count) in enumerate(days)]
+    line = " ".join(f"{x},{y}" for x, y in points)
+    out.append(f'<polygon points="{points[0][0]},255 {line} {points[-1][0]},255" '
+               'fill="#38bdae" fill-opacity="0.18"/>')
+    out.append(f'<polyline points="{line}" fill="none" stroke="#38bdae" '
+               'stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>')
+    for i, ((date, count), (x, y)) in enumerate(zip(days, points)):
+        out.append(f'<circle cx="{x}" cy="{y}" r="4" fill="{"#70a5fd" if count else "#414868"}"/>')
         if count:
-            out.append(f'<text x="{x + 11}" y="{248 - h}" font-size="11" '
+            out.append(f'<text x="{x}" y="{y - 10}" font-size="11" '
                        f'text-anchor="middle" fill="#c0caf5">{count}</text>')
         if i % 5 == 4:
             label = dt.date.fromisoformat(date).strftime("%d %b")
-            out.append(f'<text x="{x + 11}" y="277" font-size="12" '
+            out.append(f'<text x="{x}" y="277" font-size="12" '
                        f'text-anchor="middle" fill="#a9b1d6">{label}</text>')
     out.append("</svg>")
     return "\n".join(out) + "\n"
