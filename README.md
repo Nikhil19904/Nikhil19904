@@ -1,119 +1,79 @@
-<!-- ===================== PROFILE HEADER ===================== -->
-<h1 align="center">Hey, I'm Nikhil 👋</h1>
-<h3 align="center">Aspiring Data Analyst | SQL • Python • Power BI • Business Intelligence</h3>
-
 <p align="center">
-  <a href="https://github.com/Nikhil19904/Flipkart-Product-Analytics">
-    <img src="./profile-banner.svg" width="100%" alt="Nikhil — Data Analyst Portfolio Banner">
-  </a>
+  <img src="./profile-banner.svg" width="100%" alt="Nikhil Suryavanshi, Data Analyst">
 </p>
 
-<p align="center">
-  <a href="https://github.com/Nikhil19904"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/nikhil19904/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
-</p>
+<h1 align="center">Hi, I'm Nikhil Suryavanshi 👋</h1>
+<h3 align="center">Data Analyst | SQL • Python • Power BI • Excel</h3>
 
----
-
-## About Me
-
-I'm an aspiring **Data Analyst** interested in turning raw data into clear, useful business insights. I enjoy working across the analytics workflow — from data cleaning and SQL analysis to dashboards, visualization, and communicating findings.
-
-- 📊 Interested in **Data Analytics, Business Intelligence, and Data Storytelling**
-- 🧩 Practising analytical thinking and business problem-solving
-- 🛠️ Building end-to-end projects with real-world datasets
-- 📚 Currently strengthening **Pandas and Excel / WPS Spreadsheet**
-- 🎯 Focused on starting my career as a Data Analyst
-
----
-
-## Tech Stack
+<p align="center">📍 Delhi, India &nbsp;•&nbsp; 🎓 B.Tech IT, 2025 &nbsp;•&nbsp; 💼 Open to Data Analyst / BI Analyst roles</p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" alt="Core tools">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/SQL-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/Python-Data_Analysis-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI">
-  <img src="https://img.shields.io/badge/Excel_%2F_WPS-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel and WPS">
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly">
-  <img src="https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square" alt="GeoPandas">
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib">
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" alt="Seaborn">
+  <a href="https://drive.google.com/file/d/1kYAjYzG1Uvesbqv3GYC-FsvUWT3ebRbv/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-View-2ea44f?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"></a>
+  <a href="https://www.linkedin.com/in/nikhil19904/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:chauhannikhil00414@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
 
-## Featured Projects
+## 👨‍💻 About Me
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛍️ Flipkart Product Analytics</h3>
-      <p>End-to-end e-commerce analytics project exploring product, category, pricing, rating, and seller-related data to develop business insights.</p>
-      <p><strong>Stack:</strong> Python, Pandas, MySQL, Power BI, Streamlit</p>
-      <p>
-        <a href="https://github.com/Nikhil19904/Flipkart-Product-Analytics">📁 Repository</a>
-        &nbsp;•&nbsp;
-        <a href="https://flipkart-nikhil.streamlit.app/">🚀 Live Dashboard</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ Delhi EV Charging Analytics</h3>
-      <p>Geospatial and business analysis of Delhi's EV charging infrastructure, covering station distribution, operators, charging-point types, and reported power capacity.</p>
-      <p><strong>Stack:</strong> Python, GeoPandas, MySQL, Power BI, Streamlit</p>
-      <p>
-        <a href="https://github.com/Nikhil19904/Delhi_EV_Charging_Analytics">📁 Repository</a>
-        &nbsp;•&nbsp;
-        <a href="https://delhi-ev-nikhil.streamlit.app/">🚀 Live Dashboard</a>
-      </p>
-    </td>
-  </tr>
-</table>
+I turn raw data into answers a business can act on. I work across the whole workflow: cleaning data with Python and Pandas, querying it in MySQL, and presenting it through Power BI and Streamlit dashboards.
 
----
+## 💼 Experience
 
-## Current Learning Focus
+**Data Analyst, Tendr** &nbsp;|&nbsp; *July 2026 – Present* &nbsp;|&nbsp; Remote
 
-- Advanced Excel / WPS Spreadsheet
-- Pandas and data manipulation
-- Data cleaning and exploratory data analysis
-- Statistics and analytical thinking
-- Business understanding and data storytelling
+- Clean, preprocess and explore data with Python and Pandas
+- Query and transform structured datasets in MySQL
+- Build Power BI dashboards to track KPIs and communicate insights
 
----
+## 🚀 Featured Projects
 
-## GitHub Overview
+### 🛍️ [Flipkart Product Analytics](https://github.com/Nikhil19904/Flipkart-Product-Analytics)
+Analysed **20,000+ product records** to study categories, brands, pricing, discounts, sellers and ratings.
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nikhil19904&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nikhil19904&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages">
-</p>
+`Python` `Pandas` `MySQL` `Power BI` `Streamlit` &nbsp;•&nbsp; **[Live dashboard →](https://flipkart-nikhil.streamlit.app/)**
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Nikhil19904&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
-</p>
+<a href="https://github.com/Nikhil19904/Flipkart-Product-Analytics">
+  <img src="https://raw.githubusercontent.com/Nikhil19904/Flipkart-Product-Analytics/HEAD/screenshots/latest-dashboard-preview.webp" width="80%" alt="Flipkart dashboard preview">
+</a>
 
-## 3D Contribution Graph
+### ⚡ [Delhi EV Charging Analytics](https://github.com/Nikhil19904/Delhi_EV_Charging_Analytics)
+Mapped Delhi's charging infrastructure across **1,000+ station listings**, comparing districts, operators, AC/DC mix and listed power capacity.
 
+`Python` `GeoPandas` `MySQL` `Power BI` `Streamlit` &nbsp;•&nbsp; **[Live dashboard →](https://delhi-ev-nikhil.streamlit.app/)**
+
+<a href="https://github.com/Nikhil19904/Delhi_EV_Charging_Analytics">
+  <img src="https://raw.githubusercontent.com/Nikhil19904/Delhi_EV_Charging_Analytics/HEAD/streamlit_app/assets/screenshots/exective-overview.png" width="80%" alt="Delhi EV dashboard preview">
+</a>
+
+### ✈️ [Airline Operations & On-Time Performance](https://github.com/Nikhil19904/Airline-Operations-On-Time-Performance-Analytics) &nbsp;`In progress`
+Studying India's domestic aviation (May–Oct 2026) using DGCA and AAI data: passenger traffic, on-time performance, cancellations and load factor.
+
+`Excel` `MySQL` `Power BI`
+
+## 🛠️ Skills
+
+| Area | Tools |
+|---|---|
+| **Analysis** | Python, Pandas, NumPy, Excel / WPS |
+| **Database** | SQL, MySQL |
+| **Visualisation** | Power BI, Streamlit, Plotly, Matplotlib, Seaborn |
+| **Geospatial** | GeoPandas |
+| **Tools** | Git, GitHub, Jupyter, VS Code |
+
+## 🎓 Education
+
+**B.Tech in Information Technology**, Maharaja Agrasen Institute of Technology, Delhi &nbsp;|&nbsp; 2021 – 2025 &nbsp;|&nbsp; CGPA 7.5
+
+<details>
+<summary><b>📈 GitHub activity</b></summary>
+<br>
 <p align="center">
   <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="90%" alt="3D GitHub contribution graph">
 </p>
+</details>
 
 ---
 
-## Let's Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/nikhil19904/"><img src="https://img.shields.io/badge/LinkedIn-Nikhil-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
-  <a href="https://github.com/Nikhil19904"><img src="https://img.shields.io/badge/GitHub-Nikhil19904-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
-</p>
-
-<p align="center">
-  <i>Turning data into insights, one project at a time.</i>
-</p>
+<p align="center"><b>Hiring for a data role? <a href="mailto:chauhannikhil00414@gmail.com">Let's talk.</a></b></p>
