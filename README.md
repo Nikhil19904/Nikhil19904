@@ -19,6 +19,39 @@
 
 I turn raw data into answers a business can act on. I work across the whole workflow: cleaning data with Python and Pandas, querying it in MySQL, and presenting it through Power BI and Streamlit dashboards.
 
+## 🧠 Me, as a SQL query
+
+```sql
+SELECT role, superpower, currently_learning, open_to
+FROM   analysts
+WHERE  name = 'Nikhil Suryavanshi';
+```
+
+| role | superpower | currently_learning | open_to |
+|---|---|---|---|
+| Data Analyst | Turning messy data into dashboards | Advanced Excel, Statistics | Data / BI Analyst roles |
+
+## 🔄 How I Work
+
+```mermaid
+flowchart LR
+    A[❓ Business question] --> B[🧹 Clean<br>Python, Pandas]
+    B --> C[🗄️ Query<br>MySQL]
+    C --> D[📊 Visualise<br>Power BI, Streamlit]
+    D --> E[💡 Insight]
+    E -.next question.-> A
+```
+
+## 🔍 Questions My Projects Explore
+
+| Question | Project |
+|---|---|
+| Which categories and brands dominate the listings? | [Flipkart](https://github.com/Nikhil19904/Flipkart-Product-Analytics) |
+| How do discounts vary across categories? | [Flipkart](https://github.com/Nikhil19904/Flipkart-Product-Analytics) |
+| Which Delhi districts have the most charging stations? | [Delhi EV](https://github.com/Nikhil19904/Delhi_EV_Charging_Analytics) |
+| How are AC and DC charging points split? | [Delhi EV](https://github.com/Nikhil19904/Delhi_EV_Charging_Analytics) |
+| How do airlines compare on on-time performance? *(in progress)* | [Airline](https://github.com/Nikhil19904/Airline-Operations-On-Time-Performance-Analytics) |
+
 ## 💼 Experience
 
 **Data Analyst, Tendr** &nbsp;|&nbsp; *July 2026 – Present* &nbsp;|&nbsp; Remote
@@ -61,10 +94,6 @@ Studying India's domestic aviation (May–Oct 2026) using DGCA and AAI data: pas
 | **Visualisation** | Power BI, Streamlit, Plotly, Matplotlib, Seaborn |
 | **Geospatial** | GeoPandas |
 | **Tools** | Git, GitHub, Jupyter, VS Code |
-
-## 🎓 Education
-
-**B.Tech in Information Technology**, Maharaja Agrasen Institute of Technology, Delhi &nbsp;|&nbsp; 2021 – 2025 &nbsp;|&nbsp; CGPA 7.5
 
 <details>
 <summary><b>📈 GitHub activity</b></summary>
